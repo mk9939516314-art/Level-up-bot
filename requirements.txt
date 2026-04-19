@@ -1,0 +1,8 @@
+requests
+aiohttp
+protobuf
+protobuf-decoder
+pycryptodome
+urllib3
+python-dotenv
+google_play_scraper
